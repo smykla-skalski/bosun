@@ -1,6 +1,6 @@
 [tools]
 actionlint = "1.7.12"
-go = "1.27.4"
+go = "1.27.5"
 
 [tasks.deps]
 description = "Download Go modules"
